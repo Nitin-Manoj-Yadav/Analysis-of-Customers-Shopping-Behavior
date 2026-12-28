@@ -109,9 +109,10 @@ Developed an interactive Customer Shopping Behavior Dashboard to visualize impor
 - Shipping Status
 - Subscription Status
 
-## 📈 Dashboard Preview
+## 📊 Power BI Dashboard Preview
 
-![Customer Shopping Behavior Dashboard](dashboard/dashboard_preview.png)
+![Customer Shopping Behavior Dashboard](Customer_shopping_behavior_dashboard.png)
+
 
 ## 💡 Business Insights
 
